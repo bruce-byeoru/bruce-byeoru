@@ -1,0 +1,11 @@
+streamlit
+pandas
+requests
+beautifulsoup4
+lxml
+pillow
+python-dotenv
+pykrx
+matplotlib
+yfinance
+plotly
